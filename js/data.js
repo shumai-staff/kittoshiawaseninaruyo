@@ -223,6 +223,7 @@ window.SITE = {
   /* GALLERY
   往上添加最新 thumb = 縮圖*/
   gallery: [
+    { title: 'レイ　様', date: '2026/11/30', image: 'images/gallery/nes04.PNG', thumb: 'images/gallery/thumbs/nes04-thumb.png', },
     { title: '七七乳加　様', date: '2026/11/18', image: 'images/gallery/7701.jpeg', thumb: 'images/gallery/thumbs/7702-thumb.jpg', },
     { title: '九月　様', date: '2026/11/17', image: 'images/gallery/sep.png', },
     { title: '青雀　様', date: '2026/11/15', image: 'images/gallery/kapa.PNG', thumb: 'images/gallery/thumbs/kapa-thumb.png', },
@@ -308,11 +309,14 @@ window.SITE = {
     { chara: 'saki',   name: '01', image: 'images/gallery/plu-saki-nbg.1.png', note: 'いつも着てるお気に入りの日常服\n出發後兩個人一起買的第一套新衣服\n\nDesign by / 噗幣轉蛋' },
     { chara: 'hinano', name: '01', image: 'images/gallery/plu-hinano-nbg.1.png', note: 'いつも着てるお気に入りの日常服\n出發後兩個人一起買的第一套新衣服\n\nDesign by / 噗幣轉蛋' },
 
-    { chara: 'saki',   name: '02', image: 'images/gallery/ming-saki.png', note: 'のんぴりお出かけ服\n\nDesign by /  阿明 様' },
-    { chara: 'hinano', name: '02', image: 'images/gallery/ming-hinano.png', note: 'のんぴりお出かけ服\n\nDesign by /  阿明 様' },
-    
+    { chara: 'saki',   name: '02', image: 'images/gallery/nes04-saki.png', note: '\n\nDesign by /  レイ 様' },
+    { chara: 'hinano', name: '02', image: 'images/gallery/nes04-hinano.png', note: '\n\nDesign by /  レイ 様' },
+
     { chara: 'saki',   name: '03', image: 'images/gallery/nes03-saki.PNG', note: 'チャイナ服\n『満月飯店』の店員ちゃん\n\nDesign by /  レイ 様' },
     { chara: 'hinano', name: '03', image: 'images/gallery/nes03-hinano.PNG', note: 'チャイナ服\n『満月飯店』の店員ちゃん\n\nDesign by /  レイ 様' },
+    
+    { chara: 'saki',   name: '04', image: 'images/gallery/ming-saki.png', note: 'のんぴりお出かけ服\n\nDesign by /  阿明 様' },
+    { chara: 'hinano', name: '04', image: 'images/gallery/ming-hinano.png', note: 'のんぴりお出かけ服\n\nDesign by /  阿明 様' },
   ],
 
   /* UPDATE */
