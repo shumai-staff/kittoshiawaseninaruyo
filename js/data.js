@@ -309,14 +309,14 @@ window.SITE = {
     { chara: 'saki',   name: '01', image: 'images/gallery/plu-saki-nbg.1.png', note: 'いつも着てるお気に入りの日常服\n出發後兩個人一起買的第一套新衣服\n\nDesign by / 噗幣轉蛋' },
     { chara: 'hinano', name: '01', image: 'images/gallery/plu-hinano-nbg.1.png', note: 'いつも着てるお気に入りの日常服\n出發後兩個人一起買的第一套新衣服\n\nDesign by / 噗幣轉蛋' },
 
-    { chara: 'saki',   name: '02', image: 'images/gallery/nes04-saki.png', note: '\n\nDesign by /  レイ 様' },
-    { chara: 'hinano', name: '02', image: 'images/gallery/nes04-hinano.png', note: '\n\nDesign by /  レイ 様' },
+    { chara: 'saki',   name: '02', image: 'images/gallery/nes04-saki.png', note: '内緒のおめかし服\n畢竟每天都待在一起\n就算說是約會也不需要特別打扮吧\n這麼想著的兩個人前一天都為了打扮考慮了好幾個小時\n\nDesign by /  レイ 様' },
+    { chara: 'hinano', name: '02', image: 'images/gallery/nes04-hinano.png', note: '内緒のおめかし服\n畢竟每天都待在一起\n就算說是約會也不需要特別打扮吧\n這麼想著的兩個人前一天都為了打扮考慮了好幾個小時\n\nDesign by /  レイ 様' },
 
     { chara: 'saki',   name: '03', image: 'images/gallery/nes03-saki.PNG', note: 'チャイナ服\n『満月飯店』の店員ちゃん\n\nDesign by /  レイ 様' },
     { chara: 'hinano', name: '03', image: 'images/gallery/nes03-hinano.PNG', note: 'チャイナ服\n『満月飯店』の店員ちゃん\n\nDesign by /  レイ 様' },
     
-    { chara: 'saki',   name: '04', image: 'images/gallery/ming-saki.png', note: 'のんぴりお出かけ服\n\nDesign by /  阿明 様' },
-    { chara: 'hinano', name: '04', image: 'images/gallery/ming-hinano.png', note: 'のんぴりお出かけ服\n\nDesign by /  阿明 様' },
+    { chara: 'saki',   name: '04', image: 'images/gallery/ming-saki.png', note: 'のんびりお出かけ服\n\nDesign by /  阿明 様' },
+    { chara: 'hinano', name: '04', image: 'images/gallery/ming-hinano.png', note: 'のんびりお出かけ服\n\nDesign by /  阿明 様' },
   ],
 
   /* UPDATE */
