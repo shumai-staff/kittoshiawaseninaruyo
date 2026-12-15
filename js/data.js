@@ -223,6 +223,15 @@ window.SITE = {
   /* GALLERY
   往上添加最新 thumb = 縮圖*/
   gallery: [
+    { title: '藍吉　様', date: '2026/12/09', image: 'images/gallery/lji-hinano.png', thumb: 'images/gallery/thumbs/lji-hinano-thumb.png', },
+    { title: '藍吉　様', date: '2026/12/09', image: 'images/gallery/lji-saki.png', thumb: 'images/gallery/thumbs/lji-saki-thumb.png', },
+    { title: '奈奈丸　様', date: '2026/12/09', image: 'images/gallery/nnmr-saki.png', },
+    { title: '奈奈丸　様', date: '2026/12/09', image: 'images/gallery/nnmr-hinano.png', },
+    { title: '九月　様', date: '2026/12/07', image: 'images/gallery/sep-maid-01.png', },
+    { title: '九月　様', date: '2026/12/07', image: 'images/gallery/sep-maid-02.png', },
+    { title: '九月　様', date: '2026/12/07', image: 'images/gallery/sep-maid-03.png', },
+    { title: '九月　様', date: '2026/12/07', image: 'images/gallery/sep-maid-04.png', },
+    { title: 'Lufia　様', date: '2026/12/02', image: 'images/gallery/Lufia.jpg', thumb: 'images/gallery/thumbs/Lufia-thumb.jpg', },
     { title: 'レイ　様', date: '2026/11/30', image: 'images/gallery/nes04.PNG', thumb: 'images/gallery/thumbs/nes04-thumb.png', },
     { title: '七七乳加　様', date: '2026/11/18', image: 'images/gallery/7701.jpeg', thumb: 'images/gallery/thumbs/7702-thumb.jpg', },
     { title: '九月　様', date: '2026/11/17', image: 'images/gallery/sep.png', },
