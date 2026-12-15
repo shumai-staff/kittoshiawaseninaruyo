@@ -258,7 +258,7 @@ window.SITE = {
   /* STORY */
   storyTags: {
     '小説': '#e4a9c5',
-    '漫画': '#8796de',
+    'イラスト': '#8796de',
     '設定': '#BAA4D6',
     'R18': '#e0566b',
     '手描きMAD': '#D3A2C5',
@@ -273,6 +273,43 @@ window.SITE = {
       tag : '設定',
       thumb: 'images/gallery/komaru01.jpg',
       file: 'stories/000.txt',
+    },
+    {
+      id: '007',
+      type: 'comic',
+      title: '〖まとめ〗2026クリスマス～☆藍吉＆奈奈丸　様',
+      date: '2026/12/09',
+      tag : ['イラスト'],
+      pages: [
+        'images/gallery/lji-saki.png',
+        'images/gallery/lji-hianno.png',
+        'images/gallery/nnmr-saki.png',
+        'images/gallery/nnmr-hinano.png',
+      ],
+    },
+    {
+      id: '006',
+      type: 'comic',
+      title: '〖メイドパロ〗九月　様',
+      date: '2026/12/07',
+      tag : ['設定','イラスト'],
+      thumb: 'images/gallery/sep-maid-03.png',
+      pages: [
+        'images/gallery/sep-maid-01.png',
+        'images/gallery/sep-maid-02.png',
+        'images/gallery/sep-maid-03.png',
+        'images/gallery/sep-maid-04.png',
+      ],
+    },
+    {
+      id: '005',
+      type: 'comic',
+      title: '咲松愛子　様',
+      date: '2026/12/02',
+      tag : ['R18','イラスト'],
+      pages: [
+        'images/gallery/aiko.png',
+      ],
     },
     {
       id: '004',
@@ -296,7 +333,7 @@ window.SITE = {
       type: 'comic',
       title: 'ネス　様',
       date: '2026/10/10',
-      tag : ['R18', '漫画'],
+      tag : ['R18', 'イラスト'],
       pages: [
         'images/gallery/nes0.1.png',
         'images/gallery/nes0.2.png',
