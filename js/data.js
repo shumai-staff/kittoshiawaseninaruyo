@@ -223,8 +223,8 @@ window.SITE = {
   /* GALLERY
   往上添加最新 thumb = 縮圖*/
   gallery: [
-    { title: '藍吉　様', date: '2026/12/09', image: 'images/gallery/lji-hinano.png', thumb: 'images/gallery/thumbs/lji-hinano-thumb.png', },
-    { title: '藍吉　様', date: '2026/12/09', image: 'images/gallery/lji-saki.png', thumb: 'images/gallery/thumbs/lji-saki-thumb.png', },
+    { title: '藍吉　様', date: '2026/12/09', image: 'images/gallery/lji-hinano.png', thumb: 'images/gallery/thumbs/lji-hinano.png', },
+    { title: '藍吉　様', date: '2026/12/09', image: 'images/gallery/lji-saki.png', thumb: 'images/gallery/thumbs/lji-saki.png', },
     { title: '奈奈丸　様', date: '2026/12/09', image: 'images/gallery/nnmr-saki.png', },
     { title: '奈奈丸　様', date: '2026/12/09', image: 'images/gallery/nnmr-hinano.png', },
     { title: '九月　様', date: '2026/12/07', image: 'images/gallery/sep-maid-01.png', },
@@ -292,7 +292,7 @@ window.SITE = {
       title: '〖まとめ〗2026クリスマス～☆藍吉＆奈奈丸　様',
       date: '2026/12/25',
       tag : ['イラスト'],
-      thumb: 'images/gallery/thumbs/lji-hinano-thumb.png',
+      thumb: 'images/gallery/thumbs/lji-hinano.png',
       pages: [
         'images/gallery/lji-hinano.png',
         'images/gallery/lji-saki.png',
