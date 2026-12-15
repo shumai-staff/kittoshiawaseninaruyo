@@ -718,7 +718,7 @@
     const n = list.length;
     const { items, pager } = slotsHTML(list, storyPage, (s, i) =>
       `<a class="slot" href="#story-${esc(s.id)}">
-        ${thumbHTML(s.thumb, TYPE[s.type] || 'NO IMAGE')}
+        ${thumbHTML(s.thumb, '♡♡♡')}
         <span><span class="slot-no">No.${pad(n - i)}</span><span class="slot-title">${esc(s.title)}</span><span class="slot-meta"><time>${esc(s.date)}</time>${tagsOf(s)}</span></span>
       </a>`);
     page.innerHTML = head('story') + (n ? `<div class="slots single">${items}</div>${pager}` : '<p class="empty">まだ作品がありません</p>');
