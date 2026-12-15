@@ -292,7 +292,7 @@ window.SITE = {
       title: '〖まとめ〗2026クリスマス～☆藍吉＆奈奈丸　様',
       date: '2026/12/25',
       tag : ['イラスト'],
-      thumb: 'images/gallery/nnmr-hinano.png',
+      thumb: 'images/gallery/lji-hinano.png',
       pages: [
         'images/gallery/lji-saki.png',
         'images/gallery/lji-hinano.png',
