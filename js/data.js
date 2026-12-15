@@ -279,7 +279,7 @@ window.SITE = {
       type: 'comic',
       title: '〖まとめ〗えろいわんだーらんど♡咲松愛子＆ネス　様',
       date: '×××',
-      tag : ['イラスト'],
+      tag : ['R18','イラスト'],
       pages: [
         'images/gallery/aiko.png',
         'images/gallery/nes0.1.png',
@@ -292,9 +292,10 @@ window.SITE = {
       title: '〖まとめ〗2026クリスマス～☆藍吉＆奈奈丸　様',
       date: '2026/12/25',
       tag : ['イラスト'],
+      thumb: 'images/gallery/nnmr-hinano.png',
       pages: [
         'images/gallery/lji-saki.png',
-        'images/gallery/lji-hianno.png',
+        'images/gallery/lji-hinano.png',
         'images/gallery/nnmr-saki.png',
         'images/gallery/nnmr-hinano.png',
       ],
