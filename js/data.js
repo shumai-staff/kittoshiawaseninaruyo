@@ -277,7 +277,7 @@ window.SITE = {
     {
       id: '999',
       type: 'comic',
-      title: '〖まとめ〗えろいわんだーらんど♡咲松愛子＆ネス　様',
+      title: '〖まとめ〗えろいわんだーらんど♡\n咲松愛子＆ネス　様',
       date: '×××',
       tag : ['R18','イラスト'],
       pages: [
@@ -289,7 +289,7 @@ window.SITE = {
     {
       id: '006',
       type: 'comic',
-      title: '〖まとめ〗2026クリスマス～☆藍吉＆奈奈丸　様',
+      title: '〖まとめ〗2026クリスマス～☆\n藍吉＆奈奈丸　様',
       date: '2026/12/25',
       tag : ['イラスト'],
       thumb: 'images/gallery/thumbs/lji-hinano.png',
