@@ -275,10 +275,22 @@ window.SITE = {
       file: 'stories/000.txt',
     },
     {
-      id: '007',
+      id: '999',
+      type: 'comic',
+      title: '〖まとめ〗えろいわんだーらんど♡咲松愛子＆ネス　様',
+      date: '×××',
+      tag : ['イラスト'],
+      pages: [
+        'images/gallery/aiko.png',
+        'images/gallery/nes0.1.png',
+        'images/gallery/nes0.2.png',
+      ],
+    },
+    {
+      id: '006',
       type: 'comic',
       title: '〖まとめ〗2026クリスマス～☆藍吉＆奈奈丸　様',
-      date: '2026/12/09',
+      date: '2026/12/25',
       tag : ['イラスト'],
       pages: [
         'images/gallery/lji-saki.png',
@@ -288,7 +300,7 @@ window.SITE = {
       ],
     },
     {
-      id: '006',
+      id: '005',
       type: 'comic',
       title: '〖メイドパロ〗九月　様',
       date: '2026/12/07',
@@ -299,16 +311,6 @@ window.SITE = {
         'images/gallery/sep-maid-02.png',
         'images/gallery/sep-maid-03.png',
         'images/gallery/sep-maid-04.png',
-      ],
-    },
-    {
-      id: '005',
-      type: 'comic',
-      title: '咲松愛子　様',
-      date: '2026/12/02',
-      tag : ['R18','イラスト'],
-      pages: [
-        'images/gallery/aiko.png',
       ],
     },
     {
@@ -327,17 +329,6 @@ window.SITE = {
       date: '2026/10/29',
       tag : ['R18', '設定'],
       file: 'stories/003.txt',
-    },
-    {
-      id: '002',
-      type: 'comic',
-      title: 'ネス　様',
-      date: '2026/10/10',
-      tag : ['R18', 'イラスト'],
-      pages: [
-        'images/gallery/nes0.1.png',
-        'images/gallery/nes0.2.png',
-      ],
     },
     {
       id: '001',
