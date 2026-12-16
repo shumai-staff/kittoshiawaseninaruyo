@@ -97,21 +97,16 @@
     return wait(dur + 120).then(() => { ov.hidden = true; });
   }
 
-  function tear() {
+    function tear() {
     if (reduce) return Promise.resolve();
     const t = $('#tear');
-    for (const i of $$('i', t)) {
-      i.style.top = Math.random() * 92 + '%';
-      i.style.height = 2 + Math.random() * 12 + 'vh';
-      i.style.animationDelay = Math.random() * 0.18 + 's';
-    }
     t.hidden = true;
     void t.offsetWidth;
     t.hidden = false;
-    setTimeout(() => { t.hidden = true; }, 950);
-    return wait(520);
-  }
-
+    setTimeout(() => { t.hidden = true; }, 1400);
+    return wait(600);
+    }
+  
   /* ボタンの動作 */
   document.addEventListener('click', (e) => {
     const b = e.target.closest('[data-act]');
