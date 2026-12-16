@@ -350,6 +350,7 @@ window.SITE = {
 
   /* UPDATE */
   updates: [
+    { date: '2026/12/16', text: 'STORY大量更新和整理。♪' },
     { date: '2026/11/14', text: '效果調整。更新中華風服設與世界觀。' },
     { date: '2026/11/04', text: '網站公開。' },
   ],
