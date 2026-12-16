@@ -864,30 +864,19 @@ ruby rt { font-size: .5em; color: var(--lilac); }
 .viewer-cap .date { font-size: .8rem; color: var(--mute); }
 
 /* 画面切り替え */
-.tear { position: fixed; inset: 0; z-index: 250; pointer-events: none; overflow: hidden; }
-.tear i {
-  position: absolute;
-  left: -10%;
-  width: 120%;
-  mix-blend-mode: screen;
-  animation: tear-run .75s steps(6) forwards;
-}
-.tear i:nth-child(3n+1) { background: var(--pink); }
-.tear i:nth-child(3n+2) { background: var(--blue); }
-.tear i:nth-child(3n)   { background: #2a2632; mix-blend-mode: normal; }
-.tear::after {
-  content: '';
-  position: absolute;
+.tear {
+  position: fixed;
   inset: 0;
-  background: #0b0910;
-  animation: flash .9s ease-out forwards;
+  z-index: 250;
+  background: #000;
+  animation: fade-black 1.4s ease-in-out both;
 }
-@keyframes tear-run {
-  0%   { transform: translateX(-100%); opacity: 1; }
-  60%  { transform: translateX(10%); opacity: .9; }
-  100% { transform: translateX(100%); opacity: 0; }
+@keyframes fade-black {
+  0%   { opacity: 0; }
+  38%  { opacity: 1; }
+  52%  { opacity: 1; }
+  100% { opacity: 0; }
 }
-@keyframes flash { 0%, 40% { opacity: 0; } 60% { opacity: .95; } 100% { opacity: 0; } }
 
 /* スマホ */
 @media (max-width: 899px) {
