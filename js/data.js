@@ -277,7 +277,7 @@ window.SITE = {
     {
       id: '999',
       type: 'novel',
-      title: '〖まとめ〗えろいわんだーらんど♡\n咲松愛子＆ネス　様',
+      title: '〖まとめ〗えろいわんだーらんど♡',
       date: '×××',
       tag : ['R18','イラスト'],
       file: 'stories/999.txt'
